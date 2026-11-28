@@ -19,9 +19,9 @@ A flake for macOS, managed with nix-darwin and Home Manager.
 
 | Host | Machine |
 |---|---|
-| `elaina` | MacBook Pro 16-inch (2023), Apple M2 Max |
 | `luna` | MacBook Air 15-inch (2026), Apple M5 |
 | `mini` | Mac mini (2024), Apple M4 |
+| `talos` | MacBook Pro 16-inch (2023), Apple M2 Max |
 
 ## Layout
 
