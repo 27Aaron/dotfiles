@@ -31,6 +31,9 @@
       "termius"
       "visual-studio-code"
       "zed"
+      "stablyai/orca/orca"
+      "claude-code"
+      "codex"
 
       "ghostty"
 
